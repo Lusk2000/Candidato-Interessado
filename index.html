@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidatura Espontânea - Currículo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        h1, h2, h3, .serif {
+            font-family: 'Merriweather', serif;
+        }
+        @media print {
+            body {
+                background-color: white;
+            }
+            .no-print {
+                display: none;
+            }
+            .page-container {
+                box-shadow: none;
+                margin: 0;
+                padding: 0;
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body class="text-slate-700 antialiased min-h-screen flex flex-col items-center py-8">
+
+    <!-- Botão de Ação -->
+    <div class="no-print mb-6 fixed bottom-4 right-4 z-50">
+        <button onclick="window.print()" class="bg-slate-800 hover:bg-slate-700 text-white font-medium py-3 px-6 rounded-full shadow-lg transition-all flex items-center gap-2">
+            <i class="fas fa-print"></i> Imprimir / Salvar PDF
+        </button>
+    </div>
+
+    <!-- Container estilo folha A4 -->
+    <div class="page-container bg-white w-full max-w-[210mm] min-h-[297mm] shadow-2xl p-8 md:p-12 relative mx-auto">
+        
+        <!-- Cabeçalho -->
+        <header class="border-b-2 border-slate-800 pb-6 mb-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-2 uppercase tracking-wider serif">Candidato Interessado</h1>
+            <p class="text-lg text-slate-500 italic serif">Especialista em Boas Conversas & Companhia de Qualidade</p>
+            
+            <div class="mt-6 flex flex-wrap justify-center gap-4 text-sm text-slate-600">
+                <span class="flex items-center gap-2 bg-slate-100 px-3 py-1 rounded-full">
+                    <i class="fas fa-clock text-slate-800"></i> Disponibilidade: Imediata
+                </span>
+                <span class="flex items-center gap-2 bg-slate-100 px-3 py-1 rounded-full">
+                    <i class="fas fa-map-marker-alt text-slate-800"></i> Onde houver café
+                </span>
+                <span class="flex items-center gap-2 bg-slate-100 px-3 py-1 rounded-full">
+                    <i class="fas fa-file-contract text-slate-800"></i> Exclusividade recomendada
+                </span>
+            </div>
+        </header>
+
+        <!-- Corpo do Currículo -->
+        <div class="space-y-8">
+
+            <!-- Objetivo -->
+            <section>
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="w-8 h-8 bg-slate-800 text-white rounded-full flex items-center justify-center text-sm">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h2 class="text-xl font-bold text-slate-900 uppercase tracking-wide border-b border-slate-300 w-full pb-1">Objetivo Profissional</h2>
+                </div>
+                <p class="text-slate-600 leading-relaxed pl-11">
+                    Oferecer companhia honesta, risadas frequentes e presença real, com interesse genuíno em construir algo que faça sentido para ambos os "stakeholders".
+                </p>
+            </section>
+
+            <!-- Resumo -->
+            <section>
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="w-8 h-8 bg-slate-800 text-white rounded-full flex items-center justify-center text-sm">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h2 class="text-xl font-bold text-slate-900 uppercase tracking-wide border-b border-slate-300 w-full pb-1">Resumo do Perfil</h2>
+                </div>
+                <p class="text-slate-600 leading-relaxed pl-11">
+                    Perfil tranquilo, comunicativo e altamente funcional. Profissional que não coleciona joguinhos emocionais, responde mensagens em tempo hábil e possui certificação avançada em "Saber Ouvir". Histórico comprovado de bom desempenho em relações humanas e política de tolerância zero para desrespeito.
+                </p>
+            </section>
+
+            <!-- Grid de Duas Colunas -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Experiência -->
+                <section>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 bg-slate-800 text-white rounded-full flex items-center justify-center text-sm">
+                            <i class="fas fa-history"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-slate-900 uppercase tracking-wide border-b border-slate-300 w-full pb-1">Experiência</h2>
+                    </div>
+                    <ul class="pl-11 space-y-3">
+                        <li class="relative pl-4 before:content-['•'] before:absolute before:left-0 before:text-slate-400">
+                            <span class="font-semibold text-slate-800">Gestão de Conflitos:</span> Aprendeu na prática que o diálogo resolve estatisticamente mais problemas do que o silêncio.
+                        </li>
+                        <li class="relative pl-4 before:content-['•'] before:absolute before:left-0 before:text-slate-400">
+                            <span class="font-semibold text-slate-800">Maturidade Sênior:</span> Relacionamentos anteriores (projetos legados) contribuíram significativamente para a estabilidade emocional atual.
+                        </li>
+                        <li class="relative pl-4 before:content-['•'] before:absolute before:left-0 before:text-slate-400">
+                            <span class="font-semibold text-slate-800">Melhoria Contínua:</span> Foco em evolução constante, minimizando KPI's de drama desnecessário.
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Habilidades (Skills) -->
+                <section>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 bg-slate-800 text-white rounded-full flex items-center justify-center text-sm">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-slate-900 uppercase tracking-wide border-b border-slate-300 w-full pb-1">Soft Skills</h2>
+                    </div>
+                    <div class="pl-11 flex flex-wrap gap-2">
+                        <span class="bg-slate-100 text-slate-700 px-3 py-1 text-sm border border-slate-200 rounded-md">Comunicação Clara</span>
+                        <span class="bg-slate-100 text-slate-700 px-3 py-1 text-sm border border-slate-200 rounded-md">Bom Humor (Nível Avançado)</span>
+                        <span class="bg-slate-100 text-slate-700 px-3 py-1 text-sm border border-slate-200 rounded-md">Respeito ao Espaço</span>
+                        <span class="bg-slate-100 text-slate-700 px-3 py-1 text-sm border border-slate-200 rounded-md">Atenção aos Detalhes</span>
+                        <span class="bg-slate-100 text-slate-700 px-3 py-1 text-sm border border-slate-200 rounded-md">Lealdade</span>
+                        <span class="bg-slate-100 text-slate-700 px-3 py-1 text-sm border border-slate-200 rounded-md">Gerenciamento de Netflix</span>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Análise SWOT (Pontos Fortes e a Melhorar) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-4">
+                
+                <!-- Pontos Fortes -->
+                <section class="bg-green-50 p-5 rounded-lg border border-green-100">
+                    <h3 class="font-bold text-green-800 mb-3 flex items-center gap-2">
+                        <i class="fas fa-check-circle"></i> Pontos Fortes
+                    </h3>
+                    <ul class="space-y-2 text-sm text-green-900">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-plus text-xs mt-1 opacity-50"></i> Presença consistente (baixa latência).
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-plus text-xs mt-1 opacity-50"></i> Sinceridade operacional.
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-plus text-xs mt-1 opacity-50"></i> Capacidade auditada de rir de si mesmo.
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-plus text-xs mt-1 opacity-50"></i> Afeto calibrado (sem exagero).
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Pontos a Desenvolver -->
+                <section class="bg-orange-50 p-5 rounded-lg border border-orange-100">
+                    <h3 class="font-bold text-orange-800 mb-3 flex items-center gap-2">
+                        <i class="fas fa-exclamation-circle"></i> Áreas de Atenção
+                    </h3>
+                    <ul class="space-y-2 text-sm text-orange-900">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-exclamation text-xs mt-1 opacity-50"></i> Risco de gostar rápido demais.
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-exclamation text-xs mt-1 opacity-50"></i> Tendência ao apego (dentro dos limites).
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-exclamation text-xs mt-1 opacity-50"></i> Pode levar a sério algo que começou como "estágio".
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- Informações Adicionais -->
+            <section class="pt-6 mt-6 border-t border-slate-200 text-center">
+                <h2 class="text-sm font-bold text-slate-500 uppercase tracking-widest mb-2">Informações Adicionais</h2>
+                <p class="text-slate-600 italic">
+                    "Referências anteriores disponíveis mediante uma boa conversa e um café sem açúcar (ou com, negociável)."
+                </p>
+                <div class="mt-8">
+                     <p class="text-xs text-slate-400">Documento gerado com intenções genuínas. © 2024</p>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+</body>
+</html>
